@@ -11,7 +11,7 @@
 
 constexpr uint32_t SERIAL_BAUD_RATE = 250000UL; // Serial baud rate
 
-constexpr uint16_t ARM_STATE_HOLD_TIME_MS = 1000U;
+constexpr uint16_t ARM_STATE_HOLD_TIME_MS = 2000U;
 
 uint32_t armStateStartTime = 0;
 
